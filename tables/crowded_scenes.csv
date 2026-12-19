@@ -1,0 +1,5 @@
+,crowded = >= 56 objects/image (406 imgs)
+Baseline mAP50 crowded,0.1153726010684815
+Fine-tuned mAP50 crowded,0.37578711428198913
+Baseline mAP50 other,0.10981398793417589
+Fine-tuned mAP50 other,0.39933167961212623

@@ -1,0 +1,3 @@
+,mean conf TP,mean conf FP
+Baseline,0.52841604,0.38090777
+Fine-tuned,0.6273164,0.3876841

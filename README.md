@@ -23,7 +23,7 @@ The main objective is to compare their detection accuracy, recall, precision, in
 
 A demonstration video is available here:
 
-**[Watch the Project Demo on Google Drive](<img width="695" height="304" alt="image" src="https://github.com/user-attachments/assets/6c41020e-e5d3-4fe8-9de2-8db81256cdd8" />
+**[Watch the Project Demo on Google Drive](https://drive.google.com/file/d/15trwDOJJz87RzFcNfUjTiF-YQVSW_ALh/view?usp=drive_link
 )**
 
 The demo shows the fine-tuned model performing object detection on drone or traffic footage.

@@ -1,9 +1,9 @@
 # Small Object Detection Using YOLOv8: Baseline vs Fine-Tuned
 
-**AI 375 – Computer Vision | Assignment 2**
+# Code File Link
 
-**Student:** Manahil Ahmad
-
+**[Watch the Project Code File Here](https://drive.google.com/file/d/18jg_jndxubhvycwBa71-WieF0f5ZLdDe/view?usp=drive_link
+)**
 ---
 
 ## 1. Project Overview
@@ -23,7 +23,8 @@ The main objective is to compare their detection accuracy, recall, precision, in
 
 A demonstration video is available here:
 
-**[Watch the Project Demo on Google Drive](PASTE_GOOGLE_DRIVE_LINK_HERE)**
+**[Watch the Project Demo on Google Drive](<img width="695" height="304" alt="image" src="https://github.com/user-attachments/assets/6c41020e-e5d3-4fe8-9de2-8db81256cdd8" />
+)**
 
 The demo shows the fine-tuned model performing object detection on drone or traffic footage.
 

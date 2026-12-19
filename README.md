@@ -1,8 +1,11 @@
 # Small Object Detection Using YOLOv8: Baseline vs Fine-Tuned
 
-# Code File Link
+## Full Project Drive Link
+**[Watch the Project Link Here](https://drive.google.com/drive/folders/1DdIsp-4TSJnCVSaHHlg2BpkNin8vWXCc?usp=sharing
+)**
 
-**[Watch the Project Code File Here](https://drive.google.com/file/d/18jg_jndxubhvycwBa71-WieF0f5ZLdDe/view?usp=drive_link
+## Code File Link
+**[Watch the Code Book Here](https://drive.google.com/file/d/18jg_jndxubhvycwBa71-WieF0f5ZLdDe/view?usp=drive_link
 )**
 ---
 
